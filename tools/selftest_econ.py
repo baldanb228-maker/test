@@ -56,7 +56,7 @@ check(all(I.transfer_value(b, 5) == 0 for b in I.BALLS), "бөмбөг бэлэ�
 check("%" not in I.ITEMS["premium_box"].desc and "Revive" not in I.ITEMS["premium_box"].desc, "premium_box тайлбарт магадлал гарахгүй")
 check("%" not in I.ITEMS["box"].desc and "%" not in I.ITEMS["lucky_box"].desc, "box, lucky_box тайлбарт магадлал гарахгүй")
 # ---- casino
-check(utils.MAX_BET == 100_000, "дээд бооцоо 100,000", utils.MAX_BET)
+check(utils.MAX_BET == 500_000, "дээд бооцоо 500,000", utils.MAX_BET)
 check(utils.TRANSFER_LIMIT == 1_000_000 and utils.TRANSFER_WINDOW == 7 * 86400, "шилжүүлгийн хязгаар")
 check(balance.auto_heat(0, 0) == 0 and balance.auto_heat(150_000, 0) == 0, "бага ашигт тэнцвэр хэрэггүй")
 check(balance.auto_heat(10**9, 10**9) == balance.MAX_AUTO, "дээд хэмжээ")

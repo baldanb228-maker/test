@@ -19,7 +19,7 @@ BANK_FEE = 200  # банк, шилжүүлгийн шимтгэл
 JAIL_SECONDS = 12 * 3600
 PROTECT_SECONDS = int(2.5 * 3600)
 MIN_BET = 1_000
-MAX_BET = 100_000
+MAX_BET = 500_000
 TRANSFER_LIMIT = 1_000_000      # хүн бүр 7 хоногт илгээж/хүлээн авах мөнгө (+ бэлэг, дуудлагын үнэ цэн)
 TRANSFER_WINDOW = 7 * 86400
 
